@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reestruturação Tributário v3 — OBDC</title>
+<title>Reestruturação Tributário v10 — OBDC</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -160,7 +160,7 @@ tr:hover td{background:var(--bg)}
 
 <!-- CAPA -->
 <div class="cover">
-  <div class="eyebrow">OBDC Contabilidade · Confidencial · Maio 2026 · v3</div>
+  <div class="eyebrow">OBDC Contabilidade · Confidencial · Maio 2026 · v10</div>
   <h1>Reestruturação do<br>Departamento <em>Tributário</em></h1>
   <p class="cover-sub">Proposta para os sócios — nova estrutura de liderança, funções, mapa salarial e Reforma Tributária</p>
   <div class="stats">
@@ -249,9 +249,10 @@ tr:hover td{background:var(--bg)}
           <div class="box jessica" style="width:270px">
             <div class="box-name">Jéssica Driely</div>
             <div class="box-role">Coord. Integração / Onboarding</div>
-            <div class="box-sal">R$ 4.220 → reajuste* <span class="bdg b-integ">mover</span></div>
+            <div class="box-sal">R$ 4.658,69 (jun/26) <span class="bdg b-integ">jun/26</span></div>
             <ul class="box-funcs">
               <li>Onboarding de novos clientes</li>
+              <li>Automações do departamento</li>
               <li>Gerida pela Larissa</li>
             </ul>
           </div>
@@ -305,8 +306,8 @@ tr:hover td{background:var(--bg)}
             <div class="vl"></div>
             <div class="box lider" style="width:100%;max-width:168px">
               <div class="box-name">Gabryel</div>
-              <div class="box-role">Analista JR</div>
-              <div class="box-sal">R$ 3.316</div>
+              <div class="box-role">Analista PL — jun/26</div>
+              <div class="box-sal">R$ 3.316 → R$ 4.659</div>
               <div style="font-size:9px;color:var(--t3);margin-top:4px">102 clientes</div>
             </div>
           </div>
@@ -361,19 +362,19 @@ tr:hover td{background:var(--bg)}
           <div class="box contratar" style="width:255px">
             <div class="box-name">✦ Assistente Fiscal</div>
             <div class="box-role">Prado / Espaço Agrícola + RTC</div>
-            <div class="box-sal" style="color:var(--amber)">a definir <span class="bdg b-hire">contratar</span></div>
+            <div class="box-sal" style="color:var(--amber)">R$ 2.500 sugerido <span class="bdg b-hire">contratar</span></div>
           </div>
 
           <div class="box contratar" style="width:255px">
             <div class="box-name">✦ Analista Júnior</div>
             <div class="box-role">Time Lauanny / substituir Jéssica</div>
-            <div class="box-sal" style="color:var(--amber)">a definir <span class="bdg b-hire">contratar</span></div>
+            <div class="box-sal" style="color:var(--amber)">R$ 3.200 sugerido <span class="bdg b-hire">contratar</span></div>
           </div>
 
           <div class="box contratar" style="width:255px">
             <div class="box-name">✦ Assistente Fiscal</div>
             <div class="box-role">Substituir Jeferson</div>
-            <div class="box-sal" style="color:var(--amber)">a definir <span class="bdg b-hire">contratar</span></div>
+            <div class="box-sal" style="color:var(--amber)">R$ 2.500 sugerido <span class="bdg b-hire">contratar</span></div>
           </div>
 
         </div>
@@ -425,6 +426,7 @@ tr:hover td{background:var(--bg)}
       </div>
       <ul class="func-items">
         <li><strong>Onboarding de novos clientes</strong> ao sistema tributário da OBDC</li>
+        <li><strong>Automações</strong> — mapeamento e implementação de processos automatizados no departamento</li>
         <li>Gerida diretamente pela <strong>Larissa</strong></li>
         <li>Transição gradual da operação de integração que hoje está com Geovana</li>
       </ul>
@@ -457,6 +459,19 @@ tr:hover td{background:var(--bg)}
 
     <div class="func-card">
       <div class="func-header">
+        <div class="func-dot" style="background:var(--t3)"></div>
+        <div><div class="func-name">Walter (PJ)</div><div class="func-role">CND / Obrigações Acessórias · Gerido por Geovana</div></div>
+      </div>
+      <ul class="func-items">
+        <li><strong>CND</strong> — Certidões Negativas de Débito dos clientes da carteira</li>
+        <li><strong>Obrigações Acessórias</strong> — suporte e acompanhamento das entregas acessórias</li>
+        <li>Contrato PJ: <strong>R$ 25/hora · estimativa 80h/mês = R$ 2.000/mês</strong></li>
+        <li>Gerido diretamente pela <strong>Geovana</strong></li>
+      </ul>
+    </div>
+
+    <div class="func-card">
+      <div class="func-header">
         <div class="func-dot" style="background:var(--amber)"></div>
         <div><div class="func-name">Líderes de Time</div><div class="func-role">Guilherme / Lauanny / Gabriela / Gabryel / Fernanda</div></div>
       </div>
@@ -482,110 +497,265 @@ tr:hover td{background:var(--bg)}
       <thead>
         <tr>
           <th>Nome</th><th>Cargo</th><th>Nível</th>
-          <th>Salário</th><th>Ajuda custo</th><th>Ticket</th><th>Total / mês</th><th>Status</th>
+          <th>Salário</th><th>Ajuda custo</th><th>Ticket</th><th>Total / mês</th><th>↑ Reajuste jun/26</th><th>Status</th>
         </tr>
       </thead>
       <tbody>
         <tr class="tg"><td colspan="8">Coordenação</td></tr>
         <tr>
+          <tr>
+          <td><strong>Larissa Pacheco</strong></td><td>Gerente Geral</td>
+          <td><span class="tag tsr">GG</span></td>
+          <td><span class="mn mg">R$ 12.000</span></td><td><span class="mn">R$ 1.200 <span style="font-size:9px;color:var(--t3)">variável</span></span></td><td>—</td>
+          <td><span class="mn mg">R$ 13.200</span></td>
+          <td style="color:var(--t3)">—</td><td><span class="tag" style="background:var(--gold-lt);color:var(--gold)">gerência</span></td>
+        </tr>
+        <tr>
           <td>Geovana Vieira V. Raghiante</td><td>Coord. Operações</td>
           <td><span class="tag tsr">SR</span></td>
           <td><span class="mn mg">R$ 9.000</span></td><td>—</td><td>—</td>
           <td><span class="mn mg">R$ 9.000</span></td>
-          <td><span class="tag" style="background:var(--blue-lt);color:var(--blue)">coordenação</span></td>
-        </tr>
-        <tr>
-          <td>Jessica Driely P. S. da Silva</td><td>Coord. Integração</td>
-          <td><span class="tag tjr">JR</span></td>
-          <td><span class="mn mg">R$ 4.220</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td>
-          <td><span class="mn mg">R$ 5.099</span></td>
-          <td><span class="tag tmove">→ reajuste</span></td>
+          <td style="color:var(--t3)">—</td><td><span class="tag" style="background:var(--blue-lt);color:var(--blue)">coordenação</span></td>
         </tr>
 
         <tr class="tg"><td colspan="8">Líderes de time (sob Geovana)</td></tr>
-        <tr><td>Guilherme Ribeiro</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 5.275</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 6.154</span></td><td></td></tr>
-        <tr><td>Lauanny Kelly C. da Silva</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 5.275</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 6.154</span></td><td></td></tr>
-        <tr><td>Gabriela Machado e Oliveira</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 5.275</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 6.154</span></td><td></td></tr>
-        <tr><td>Fernanda Guardieiro de Almeida</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 4.659</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 5.538</span></td><td></td></tr>
-        <tr><td>Gabryel Pereira Tavares</td><td>Analista Fiscal JR</td><td><span class="tag tjr">JR</span></td><td><span class="mn mg">R$ 3.316</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.645</span></td><td></td></tr>
+        <tr><td>Guilherme Ribeiro</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 5.275</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 6.154</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Lauanny Kelly C. da Silva</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 5.275</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 6.154</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Gabriela Machado e Oliveira</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 5.275</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 6.154</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Fernanda Guardieiro de Almeida</td><td>Analista Fiscal PL</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 4.659</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 5.538</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Gabryel Pereira Tavares</td><td>Analista Fiscal PL — Faixa 1</td><td><span class="tag tpl">PL</span></td><td><span class="mn mg">R$ 3.316</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 4.195</span></td><td><strong style="color:#b03020;font-family:'Playfair Display',serif;font-size:13px">R$ 4.659 (+1.343)</strong></td><td><span class="tag tmove">jun/26</span></td></tr>
 
+        <tr>
+          <td>Jessica Driely P. S. da Silva</td><td>Analista Fiscal PL → Integração</td>
+          <td><span class="tag tpl">PL</span></td>
+          <td><span class="mn mg">R$ 4.220</span></td><td><span class="mn">R$ 550</span></td><td><span class="mn">R$ 329</span></td>
+          <td><span class="mn mg">R$ 5.099</span></td>
+          <td><strong style="color:#b03020;font-family:'Playfair Display',serif;font-size:13px">R$ 4.658 (+439)</strong></td>
+          <td><span class="tag tmove">jun/26</span></td>
+        </tr>
         <tr class="tg"><td colspan="8">Analistas Júnior</td></tr>
-        <tr><td>Graziella Carvalho S. de Oliveira</td><td>Analista Fiscal JR</td><td><span class="tag tjr">JR</span></td><td><span class="mn mg">R$ 4.600</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 4.929</span></td><td></td></tr>
-        <tr><td>Thalita Ramos Silva</td><td>Analista Fiscal JR</td><td><span class="tag tjr">JR</span></td><td><span class="mn mg">R$ 3.721</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 4.050</span></td><td></td></tr>
-        <tr><td>Luciana da Costa Santana</td><td>Analista Fiscal JR</td><td><span class="tag tjr">JR</span></td><td><span class="mn mg">R$ 3.720</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 4.049</span></td><td></td></tr>
+        <tr><td>Thalita Ramos Silva</td><td>Analista Fiscal JR</td><td><span class="tag tjr">JR</span></td><td><span class="mn mg">R$ 3.721</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 4.050</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Luciana da Costa Santana</td><td>Analista Fiscal JR</td><td><span class="tag tjr">JR</span></td><td><span class="mn mg">R$ 3.720</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 4.049</span></td><td></td></tr>
 
         <tr class="tg"><td colspan="8">Assistentes Fiscais</td></tr>
-        <tr><td>Ana Laura Tavares de Oliveira</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 3.316</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.645</span></td><td></td></tr>
-        <tr><td>Larissa Bernardes de Oliveira</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 3.316</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.645</span></td><td></td></tr>
-        <tr><td>Bianca Menezes Gonçalves Silva</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.966</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.295</span></td><td></td></tr>
-        <tr><td>Felipe Andrade Neves</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.961</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.290</span></td><td></td></tr>
-        <tr><td>Marizete Borges Ribeiro</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.470</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.799</span></td><td></td></tr>
-        <tr><td>Douglas Barbosa da Silva</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.500</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.829</span></td><td></td></tr>
-        <tr><td>Gabriella Amanda de S. Cardoso</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.500</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.829</span></td><td></td></tr>
-        <tr><td>Jeferson <em style="color:var(--t3);font-size:10px">(a substituir)</em></td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.500</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.829</span></td><td><span class="tag" style="background:var(--red-lt);color:var(--red)">substituir</span></td></tr>
+        <tr><td>Ana Laura Tavares de Oliveira</td><td>Assistente Fiscal → Analista JR</td><td><span class="tag tjr">JR</span></td><td><span class="mn mg">R$ 3.316</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.645</span></td><td><strong style="color:#b03020;font-family:'Playfair Display',serif;font-size:13px">R$ 3.720 (+404)</strong></td><td><span class="tag tmove">jun/26</span></td></tr><tr><td>Larissa Bernardes de Oliveira</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 3.316</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.645</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Bianca Menezes Gonçalves Silva</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.966</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.295</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Felipe Andrade Neves</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.961</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 3.290</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Marizete Borges Ribeiro</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.470</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.799</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Douglas Barbosa da Silva</td><td>Assistente Fiscal → Faixa 2</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.500</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.829</span></td><td><strong style="color:#b03020;font-family:'Playfair Display',serif;font-size:13px">R$ 2.961 (+461)</strong></td><td><span class="tag tmove">jun/26</span></td></tr><tr><td>Gabriella Amanda de S. Cardoso</td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.500</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.829</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Jeferson <em style="color:var(--t3);font-size:10px">(a substituir)</em></td><td>Assistente Fiscal</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.500</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.829</span></td><td><span class="tag" style="background:var(--red-lt);color:var(--red)">substituir</span></td></tr>
 
         <tr class="tg"><td colspan="8">Auxiliares Fiscais</td></tr>
-        <tr><td>Kelle Garcia Assunção</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 2.360</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.689</span></td><td></td></tr>
-        <tr><td>Rafael Duarte Couto</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 2.240</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.569</span></td><td></td></tr>
-        <tr><td>Gaspar dos Reis Cardoso Junior</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 2.200</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.529</span></td><td></td></tr>
-        <tr><td>Lara Rayne Rodrigues Souza</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 2.111</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.440</span></td><td></td></tr>
-        <tr><td>Sara</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 1.679</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.008</span></td><td></td></tr>
+        <tr><td>Kelle Garcia Assunção</td><td>Auxiliar Fiscal → Assistente Faixa 3</td><td><span class="tag taux">ASS</span></td><td><span class="mn mg">R$ 2.360</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.689</span></td><td><strong style="color:#b03020;font-family:'Playfair Display',serif;font-size:13px">R$ 2.690 (+330)</strong></td><td><span class="tag tmove">jun/26</span></td></tr><tr><td>Rafael Duarte Couto</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 2.240</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.569</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Gaspar dos Reis Cardoso Junior</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 2.200</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.529</span></td><td><strong style="color:#b03020;font-family:'Playfair Display',serif;font-size:13px">R$ 2.500 (+300)</strong></td><td><span class="tag tmove">jun/26</span></td></tr><tr><td>Lara Rayne Rodrigues Souza</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 2.111</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.440</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Sara</td><td>Auxiliar Fiscal</td><td><span class="tag taux">AUX</span></td><td><span class="mn mg">R$ 1.679</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 2.008</span></td><td></td></tr>
 
         <tr class="tg"><td colspan="8">Estagiárias</td></tr>
-        <tr><td>Maria Luiza Mendes Pereira</td><td>Estagiária</td><td><span class="tag test">EST</span></td><td><span class="mn mg">R$ 1.000</span></td><td>—</td><td><span class="mn">R$ 200</span></td><td><span class="mn mg">R$ 1.200</span></td><td></td></tr>
-        <tr><td>Estela</td><td>Estagiária</td><td><span class="tag test">EST</span></td><td><span class="mn mg">R$ 1.000</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 1.329</span></td><td></td></tr>
-        <tr><td>Jessica Cardoso</td><td>Estagiária</td><td><span class="tag test">EST</span></td><td><span class="mn mg">R$ 1.000</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 1.329</span></td><td></td></tr>
+        <tr><td>Maria Luiza Mendes Pereira</td><td>Estagiária</td><td><span class="tag test">EST</span></td><td><span class="mn mg">R$ 1.000</span></td><td>—</td><td><span class="mn">R$ 200</span></td><td><span class="mn mg">R$ 1.200</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Estela</td><td>Estagiária</td><td><span class="tag test">EST</span></td><td><span class="mn mg">R$ 1.000</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 1.329</span></td><td></td><td style="color:var(--t3);font-size:12px">—</td></tr><tr><td>Jessica Cardoso</td><td>Estagiária</td><td><span class="tag test">EST</span></td><td><span class="mn mg">R$ 1.000</span></td><td>—</td><td><span class="mn">R$ 329</span></td><td><span class="mn mg">R$ 1.329</span></td><td></td></tr>
 
         <tr class="tg"><td colspan="8">A contratar — RTC (novas vagas)</td></tr>
         <tr>
           <td><em style="color:var(--t3)">✦ Analista Sênior RTC</em></td><td>IBS / CBS</td>
           <td><span class="tag tsr">SR</span></td>
-          <td><span class="mn mpp">R$ 8–10k*</span></td><td>a def.</td><td><span class="mn">R$ 329</span></td>
-          <td><span class="mn mpp">~R$ 9–11k*</span></td><td><span class="tag tnew">contratar</span></td>
-        </tr>
-        <tr>
+          <td><span class="mn mpp">R$ 8.500*</span></td><td>a def.</td><td><span class="mn">R$ 329</span></td>
+          <td><span class="mn mpp">R$ 8.829*</span></td>
+          <td style="color:var(--t3)">—</td><td><span class="tag tnew">contratar</span></td></tr><tr>
           <td><em style="color:var(--t3)">✦ Analista Júnior RTC</em></td><td>IBS / CBS</td>
           <td><span class="tag tjr">JR</span></td>
-          <td><span class="mn mpp">R$ 3,5–4,5k*</span></td><td>a def.</td><td><span class="mn">R$ 329</span></td>
-          <td><span class="mn mpp">~R$ 4–5k*</span></td><td><span class="tag tnew">contratar</span></td>
-        </tr>
-        <tr>
+          <td><span class="mn mpp">R$ 3.200*</span></td><td>a def.</td><td><span class="mn">R$ 329</span></td>
+          <td><span class="mn mpp">R$ 3.529*</span></td>
+          <td style="color:var(--t3)">—</td><td><span class="tag tnew">contratar</span></td></tr><tr>
           <td><em style="color:var(--t3)">✦ Assistente (Prado/Espaço+RTC)</em></td><td>Assistente Fiscal</td>
           <td><span class="tag taux">ASS</span></td>
           <td><span class="mn" style="color:var(--amber)">a definir</span></td><td>—</td><td><span class="mn">R$ 329</span></td>
           <td><span class="mn" style="color:var(--amber)">a definir</span></td><td><span class="tag tnew">contratar</span></td>
-        </tr>
-        <tr>
+        <td style="color:var(--t3);font-size:12px">—</td></tr><tr>
           <td><em style="color:var(--t3)">✦ Analista JR (time Lauanny)</em></td><td>Analista Fiscal JR</td>
           <td><span class="tag tjr">JR</span></td>
           <td><span class="mn" style="color:var(--amber)">a definir</span></td><td>—</td><td><span class="mn">R$ 329</span></td>
           <td><span class="mn" style="color:var(--amber)">a definir</span></td><td><span class="tag tnew">contratar</span></td>
-        </tr>
-        <tr>
+        <td style="color:var(--t3);font-size:12px">—</td></tr><tr>
           <td><em style="color:var(--t3)">✦ Assistente (subst. Jeferson)</em></td><td>Assistente Fiscal</td>
           <td><span class="tag taux">ASS</span></td>
           <td><span class="mn" style="color:var(--amber)">a definir</span></td><td>—</td><td><span class="mn">R$ 329</span></td>
           <td><span class="mn" style="color:var(--amber)">a definir</span></td><td><span class="tag tnew">contratar</span></td>
         </tr>
 
+        <tr class="tg"><td colspan="9">PJ / Prestador de Serviços</td></tr>
+        <tr>
+          <td><strong>Walter</strong></td>
+          <td>CND / Obrigações Acessórias</td>
+          <td><span class="tag" style="background:#f0f0e8;color:#6a6a58;font-size:9px;font-weight:700;padding:2px 8px;border-radius:20px;text-transform:uppercase">PJ</span></td>
+          <td><span class="mn" style="color:var(--t2)">R$ 25/h × 80h</span></td>
+          <td style="color:var(--t3)">—</td>
+          <td style="color:var(--t3)">—</td>
+          <td><span class="mn mg">~R$ 2.000</span></td>
+          <td style="color:var(--t3)">—</td>
+          <td><span class="tag" style="background:var(--bg2);color:var(--t2);font-size:9px;font-weight:700;padding:2px 8px;border-radius:20px;text-transform:uppercase">estimativa</span></td>
+        </tr>
         <tr class="ttot">
-          <td colspan="3"><strong>Total atual — 25 pessoas</strong></td>
-          <td><strong class="mn">R$ 80.581</strong></td>
-          <td><strong class="mn">R$ 5.300</strong></td>
-          <td><strong class="mn">R$ 7.976</strong></td>
-          <td><strong class="mn mg">R$ 91.107</strong></td><td></td>
+          <td colspan="3"><strong>Total atual — 26 pessoas + 1 PJ</strong></td>
+          <td><strong class="mn">R$ 92.580 <span style="font-size:9px;color:var(--t3)">+ R$2k PJ</span></strong></td>
+          <td><strong class="mn">R$ 4.500</strong></td>
+          <td><strong class="mn">R$ 7.767</strong></td>
+          <td><strong class="mn mg">~R$ 106.847</strong></td>
+          <td><strong style="color:#b03020;font-family:'Playfair Display'.serif">+R$ 3.277</strong></td>
+          <td></td>
         </tr>
       </tbody>
     </table>
   </div>
-  <p style="font-size:10.5px;color:var(--t3);margin-top:10px">Base: folha abr/26, coluna P (Salário Atual). * Estimativas — a definir com RH.</p>
+  
+  <div style="background:var(--white);border:1px solid var(--b);border-left:4px solid #b03020;border-radius:10px;padding:20px 24px;margin-top:16px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+    <div>
+      <div style="font-size:10px;color:var(--t3);text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px">Impacto total — reajustes jun/26</div>
+      <div style="font-family:'Playfair Display',serif;font-size:28px;color:#b03020">+R$ 3.277 / mês</div>
+      <div style="font-size:12px;color:var(--t2);margin-top:2px">R$ 39.324 / ano</div>
+    </div>
+    <div style="flex:1;min-width:280px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div style="background:var(--bg);border-radius:6px;padding:10px 14px">
+          <div style="font-size:10px;color:var(--t3);margin-bottom:2px">Douglas</div>
+          <div style="font-family:'Playfair Display',serif;color:#b03020">+R$ 461</div>
+          <div style="font-size:10px;color:var(--t3)">Assistente → Faixa 2</div>
+        </div>
+        <div style="background:var(--bg);border-radius:6px;padding:10px 14px">
+          <div style="font-size:10px;color:var(--t3);margin-bottom:2px">Jéssica Driely</div>
+          <div style="font-family:'Playfair Display',serif;color:#b03020">+R$ 439</div>
+          <div style="font-size:10px;color:var(--t3)">→ Analista PL + coord.</div>
+        </div>
+        <div style="background:var(--bg);border-radius:6px;padding:10px 14px">
+          <div style="font-size:10px;color:var(--t3);margin-bottom:2px">Kelle</div>
+          <div style="font-family:'Playfair Display',serif;color:#b03020">+R$ 330</div>
+          <div style="font-size:10px;color:var(--t3)">Assistente → Faixa 3</div>
+        </div>
+        <div style="background:var(--bg);border-radius:6px;padding:10px 14px">
+          <div style="font-size:10px;color:var(--t3);margin-bottom:2px">Ana Laura</div>
+          <div style="font-family:'Playfair Display',serif;color:#b03020">+R$ 404</div>
+          <div style="font-size:10px;color:var(--t3)">→ Analista JR</div>
+        </div>
+        <div style="background:var(--bg);border-radius:6px;padding:10px 14px;grid-column:span 2">
+          <div style="font-size:10px;color:var(--t3);margin-bottom:2px">Gabryel</div>
+          <div style="font-family:'Playfair Display',serif;color:#b03020">+R$ 1.343</div>
+          <div style="font-size:10px;color:var(--t3)">→ Analista PL Faixa 1</div>
+        </div>
+      </div>
+    </div>
+  </div>
+<p style="font-size:10.5px;color:var(--t3);margin-top:10px">Base: folha abr/26, coluna P (Salário Atual). * Estimativas — a definir com RH.</p>
 </div>
+<div class="divider"></div>
+
+<!-- METAS E PREMIAÇÕES -->
+<div class="page">
+  <div class="sh"><span class="sh-n">05</span><h2 class="sh-t">Metas e premiações — <span>Tributário 2026</span></h2></div>
+
+  <!-- INTRO -->
+  <div style="background:var(--white);border:1px solid var(--b);border-left:4px solid var(--gold-md);border-radius:10px;padding:20px 24px;margin-bottom:28px;font-size:13px;color:var(--t2);line-height:1.7">
+    Modelo de metas apresentado à diretoria. Divide-se em duas dimensões — <strong style="color:var(--t1)">Individual</strong> e <strong style="color:var(--t1)">Time</strong> — com formas de medição, prazos e premiações definidos.
+  </div>
+
+  <!-- GRID INDIVIDUAL + TIME -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px">
+
+    <!-- INDIVIDUAL -->
+    <div style="background:var(--white);border:1px solid var(--b);border-radius:10px;overflow:hidden">
+      <div style="background:var(--bg2);padding:12px 20px;border-bottom:1px solid var(--b)">
+        <div style="font-weight:700;font-size:13px">Individual</div>
+      </div>
+      <div style="padding:18px 20px;display:flex;flex-direction:column;gap:16px">
+
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--t1);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px">Plenos e Operacional</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:5px">
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>Seguir padrão Iso (Relatórios, Nomenclaturas e Processos)</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>98% das entregas mensais dentro do prazo (2 dias de antecedência)</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>98% das entregas das obrigações acessórias dentro do mês</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>Buscar conhecimento fora</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>Redução das multas</li>
+          </ul>
+        </div>
+
+        <div style="border-top:1px solid var(--b);padding-top:14px">
+          <div style="font-size:11px;font-weight:700;color:var(--t1);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px">Supervisão</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:5px">
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>Garantir todas as entregas anuais do time (Acessórias sem pendências — guias lidas e justificadas)</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>Buscar conhecimento fora</li>
+          </ul>
+        </div>
+
+        <div style="border-top:1px solid var(--b);padding-top:14px">
+          <div style="font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px">Forma de metrificar</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--blue)">·</span>Entregas Acessórias</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--blue)">·</span>Trazer algo novo no decorrer do ano para compartilhar no Conexão Café e na Feedz</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--blue)">·</span>Controle das multas ocasionadas</li>
+          </ul>
+          <div style="margin-top:10px;font-size:11px;color:var(--t3)"><strong style="color:var(--t2)">Prazo:</strong> Trimestral (Plenos e Operacional) · Anual (Supervisão)</div>
+        </div>
+
+      </div>
+
+      <!-- PREMIAÇÃO INDIVIDUAL -->
+      <div style="background:var(--red-lt);border-top:2px solid var(--red);padding:16px 20px">
+        <div style="font-size:11px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px">Premiação</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="font-size:12px;color:var(--t1)">
+            <strong>Supervisão:</strong>
+            <span style="color:var(--t2)"> Reconhecimento Financeiro Anual (Bonificação Caju — Saldo Livre · R$ XX) + 1 day off</span>
+          </div>
+          <div style="font-size:12px;color:var(--t1)">
+            <strong>Plenos:</strong>
+            <span style="color:var(--t2)"> Reconhecimento Financeiro Trimestral (Bonificação Caju — Saldo Livre · 10% do Fixo) + 1 day off</span>
+          </div>
+          <div style="font-size:12px;color:var(--t1)">
+            <strong>Operação:</strong>
+            <span style="color:var(--t2)"> Direito a 3 dias home office durante o próximo trimestre</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIME -->
+    <div style="background:var(--white);border:1px solid var(--b);border-radius:10px;overflow:hidden">
+      <div style="background:var(--bg2);padding:12px 20px;border-bottom:1px solid var(--b)">
+        <div style="font-weight:700;font-size:13px">Time</div>
+      </div>
+      <div style="padding:18px 20px;display:flex;flex-direction:column;gap:16px">
+
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:5px">
+          <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>95% das entregas mensais das guias dentro do prazo (2 dias de antecedência)</li>
+          <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>95% das entregas das obrigações acessórias dentro do mês</li>
+          <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>2 treinamentos promovidos pelo próprio time, a cada 4 meses</li>
+          <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>Identificar oportunidades para as empresas</li>
+          <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--gold-md)">·</span>Redução das multas</li>
+        </ul>
+
+        <div style="border-top:1px solid var(--b);padding-top:14px">
+          <div style="font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px">Forma de metrificar</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:4px">
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--blue)">·</span>Entregas Acessórias</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--blue)">·</span>Aplicação de Questionário sobre o treinamento</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--blue)">·</span>Relatório Apresentado junto à Liderança</li>
+            <li style="font-size:12px;color:var(--t2);padding-left:12px;position:relative"><span style="position:absolute;left:0;color:var(--blue)">·</span>Controle das multas ocasionadas</li>
+          </ul>
+          <div style="margin-top:10px;font-size:11px;color:var(--t3)"><strong style="color:var(--t2)">Prazo:</strong> Semestral (Julho e Janeiro)</div>
+        </div>
+
+      </div>
+
+      <!-- PREMIAÇÃO TIME -->
+      <div style="background:var(--red-lt);border-top:2px solid var(--red);padding:16px 20px">
+        <div style="font-size:11px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px">Premiação</div>
+        <div style="font-size:12px;color:var(--t1)">
+          <strong>Happy Hour</strong>
+          <span style="color:var(--t2)"> — OBDC irá fornecer <strong style="color:var(--t1)">R$ 1.250,00</strong></span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- NOTA RODAPÉ -->
+  <div style="background:var(--bg2);border:1px solid var(--b);border-radius:8px;padding:14px 20px;font-size:11.5px;color:var(--t2);line-height:1.6">
+    <strong style="color:var(--t1)">Obs.:</strong> O valor do Reconhecimento Financeiro Anual para Supervisão (R$ XX) será definido em alinhamento com a diretoria. Os demais critérios e premiações já foram apresentados e aprovados.
+  </div>
+</div>
+
 
 <div class="divider"></div>
 
-<!-- 05 IMPACTO FINANCEIRO -->
+<!-- 06 IMPACTO FINANCEIRO -->
 <div class="page">
-  <div class="sh"><span class="sh-n">05</span><h2 class="sh-t">Impacto financeiro — <span>custo da reestruturação</span></h2></div>
+  <div class="sh"><span class="sh-n">06</span><h2 class="sh-t">Impacto financeiro — <span>custo da reestruturação</span></h2></div>
   <div class="cost-row">
     <div class="cc"><div class="cc-num" style="color:var(--t2)">R$ 80,6k</div><div class="cc-lbl">folha atual / mês</div><div class="cc-note">25 pessoas · abr/26</div></div>
     <div class="cc"><div class="cc-num" style="color:var(--purple)">+ R$ 11,5–14,5k</div><div class="cc-lbl">2 novas vagas RTC</div><div class="cc-note">SR + JR IBS/CBS</div></div>
@@ -593,22 +763,13 @@ tr:hover td{background:var(--bg)}
     <div class="cc"><div class="cc-num" style="color:var(--gold)">R$ 97–103k</div><div class="cc-lbl">folha estimada pós-reest.</div><div class="cc-note">aumento ~20–28%</div></div>
   </div>
 
-  <div style="background:var(--white);border:1px solid var(--b);border-radius:10px;padding:24px;margin-top:20px">
-    <h3 style="font-family:'Playfair Display',serif;font-size:17px;margin-bottom:16px">Consolidado departamento — abr/26 (c/ benefícios)</h3>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px">
-      <div style="text-align:center;padding:14px;background:var(--bg);border-radius:8px"><div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--blue);margin-bottom:3px">R$ 92,7k</div><div style="font-size:9.5px;color:var(--t3);text-transform:uppercase;letter-spacing:.1em">Contábil · 23 pessoas</div></div>
-      <div style="text-align:center;padding:14px;background:var(--bg);border-radius:8px"><div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--gold);margin-bottom:3px">R$ 91,1k</div><div style="font-size:9.5px;color:var(--t3);text-transform:uppercase;letter-spacing:.1em">Tributário · 25 pessoas</div></div>
-      <div style="text-align:center;padding:14px;background:var(--bg);border-radius:8px"><div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--green);margin-bottom:3px">R$ 34,0k</div><div style="font-size:9.5px;color:var(--t3);text-transform:uppercase;letter-spacing:.1em">Trabalhista · 8 pessoas</div></div>
-      <div style="text-align:center;padding:14px;background:var(--gold-lt);border:1px solid #d8c090;border-radius:8px"><div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--gold);margin-bottom:3px">R$ 217,8k</div><div style="font-size:9.5px;color:var(--t3);text-transform:uppercase;letter-spacing:.1em">Total · 56 pessoas</div></div>
-    </div>
-  </div>
-</div>
+
 
 <div class="divider"></div>
 
 <!-- 06 REFORMA -->
 <div class="page">
-  <div class="sh"><span class="sh-n">06</span><h2 class="sh-t">Reforma tributária — <span>cronograma e urgência</span></h2></div>
+  <div class="sh"><span class="sh-n">07</span><h2 class="sh-t">Reforma tributária — <span>cronograma e urgência</span></h2></div>
   <div class="reform-box">
     <h3>Por que a contratação do Sênior RTC é estratégica?</h3>
     <p style="color:var(--t2);font-size:13px;line-height:1.7">A carteira tributária da OBDC tem <strong style="color:var(--t1)">306 clientes no agronegócio</strong> — o setor com maior impacto na transição IBS/CBS. Com a saída da Leilane, a empresa ficou sem especialista sênior em IBS/CBS. <strong style="color:var(--t1)">A nova equipe RTC (SR + JR) é a resposta direta a esse risco.</strong></p>
@@ -625,7 +786,7 @@ tr:hover td{background:var(--bg)}
 
 <!-- 07 PLANO -->
 <div class="page">
-  <div class="sh"><span class="sh-n">07</span><h2 class="sh-t">Plano de ação — <span>próximos passos</span></h2></div>
+  <div class="sh"><span class="sh-n">08</span><h2 class="sh-t">Plano de ação — <span>próximos passos</span></h2></div>
   <div class="phases">
     <div class="ph" style="border-left:4px solid var(--red)">
       <div class="ph-n" style="color:var(--bg3)">01</div>
@@ -665,7 +826,7 @@ tr:hover td{background:var(--bg)}
 
 <!-- RODAPÉ -->
 <div style="padding:32px 48px;text-align:center;border-top:1px solid var(--b);background:var(--white)">
-  <p style="font-size:10.5px;color:var(--t3)">Documento confidencial · OBDC Contabilidade · Maio 2026 · v3 · Base: folha abr/2026, coluna P</p>
+  <p style="font-size:10.5px;color:var(--t3)">Documento confidencial · OBDC Contabilidade · Maio 2026 · v10 · Base: folha abr/2026, coluna P</p>
   <p style="font-size:10.5px;color:var(--t3);margin-top:3px">Valores estimados para novas contratações sujeitos a negociação com RH e sócios.</p>
 </div>
 
